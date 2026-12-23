@@ -6,7 +6,8 @@ The report includes a dedicated Home Page and five analytical dashboards. Each d
 
 ## Home Page
 
-![Workforce Analytics Home Page](screenshots/home-page.png)
+<img width="1335" height="728" alt="image" src="https://github.com/user-attachments/assets/47e3d27b-d2fd-476a-a6fc-9d473369ef33" />
+
 
 The Home Page introduces the report and provides a starting point for exploring the five dashboards.
 
@@ -14,31 +15,36 @@ The Home Page introduces the report and provides a starting point for exploring 
 
 ### Dashboard 01
 
-![Dashboard 01](screenshots/dashboard-01.png)
+<img width="1338" height="742" alt="image" src="https://github.com/user-attachments/assets/cf61cf12-8ea5-4525-9a7e-5f80fa791e2a" />
+
 
 The first dashboard combines KPI cards, slicers, a detailed table, and several chart types. A map adds a geographic view of the data.
 
 ### Dashboard 02
 
-![Dashboard 02](screenshots/dashboard-02.png)
+<img width="1341" height="747" alt="image" src="https://github.com/user-attachments/assets/6e92d927-482b-40bd-b4d0-d8bf81491800" />
+
 
 This page combines KPI cards and filters with a treemap, bar chart, line chart, donut chart, column chart, and map. The different visuals make it possible to examine the data from several angles on one page.
 
 ### Dashboard 03
 
-![Dashboard 03](screenshots/dashboard-03.png)
+<img width="1349" height="753" alt="image" src="https://github.com/user-attachments/assets/7b3bf609-6732-4ab0-b2e1-a0ae8de0091c" />
+
 
 The third dashboard includes a scatter chart, a donut chart, a column chart, a clustered bar chart, and a 100% stacked column chart. KPI cards and a detailed table support the visual analysis.
 
 ### Dashboard 04
 
-![Dashboard 04](screenshots/dashboard-04.png)
+<img width="1353" height="736" alt="image" src="https://github.com/user-attachments/assets/2e1122cc-947c-4050-a9a9-eb7aed1316cc" />
+
 
 This dashboard brings together a line chart, a clustered bar chart, a donut chart, a column chart, and a map. Slicers let readers narrow the view, while the table provides a more detailed look at the data.
 
 ### Dashboard 05
 
-![Dashboard 05](screenshots/dashboard-05.png)
+<img width="1341" height="750" alt="image" src="https://github.com/user-attachments/assets/18de7d93-7f4b-4503-8046-62f60511637e" />
+
 
 The fifth dashboard includes a funnel, a treemap, a scatter chart, KPI cards, and a detailed table. It adds a different set of visual perspectives to the report.
 
