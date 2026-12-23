@@ -48,6 +48,11 @@ This dashboard brings together a line chart, a clustered bar chart, a donut char
 
 The fifth dashboard includes a funnel, a treemap, a scatter chart, KPI cards, and a detailed table. It adds a different set of visual perspectives to the report.
 
+
+## video
+[![Play Video](https://img.shields.io/badge/▶%20Play-Video-success?style=for-the-badge)](https://drive.google.com/file/d/1Ll20xGPpQ72SVOb-ehCRyiAsJEVnF0y/view?usp=sharing)
+
+
 ## Key Workforce Metrics
 
 The report includes measures for:
